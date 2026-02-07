@@ -1,0 +1,181 @@
+body{
+    background-color: rgb(159, 220, 255);
+}
+
+#website{
+    text-align: center;
+    color: darkblue; 
+}
+.picture{
+    width: 100%;
+    margin: 20px auto;
+    text-align: left;
+    font-size: 0;
+    border: 1px solid #ddd;
+
+}
+header{
+    background-color:darkblue;
+    height: 76px;
+}
+.links{
+    vertical-align: middle;
+    display: inline;
+    margin-left: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+#image{
+    border-radius: 100px;
+    display: inline-block;
+    height: 35px;
+    width: 40px;
+   vertical-align: middle;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   margin-left: 10px;
+}
+button{
+    display: inline-block;
+    margin-left: 200px;
+    background-color: rgb(138, 202, 255);
+    border-radius: 10px;
+   
+}
+nav{
+    text-align: right;
+    font-size: large;
+}
+
+.links:hover{
+ color: rgb(32, 203, 255);
+}
+.frontend{
+    display: inline-block;
+    width: 30%;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 180px;
+}
+.info{
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+}
+#card1{ 
+    margin-left: 240px;
+    padding: 3px;
+    background-color: rgb(218, 241, 255);
+    border: 3px solid rgb(0, 28, 151);
+    display: inline-block;
+    text-align: center;
+    border-radius: 15px;
+    width: 150px;  
+    height: 240px;
+}
+#card1:hover{
+    background-color: rgb(131, 205, 255);
+}
+#card2:hover{
+    background-color: rgb(131, 205, 255);
+}
+#card3:hover{
+    background-color: rgb(131, 205, 255);
+}
+#web{
+   width: 80%;
+   height: 70px;
+   border-radius: 1px;
+   display: inline-block;
+   padding-top: 5px;
+}
+#uiux{
+
+   width: 80%;
+   height: 70px;
+   border-radius: 1px;
+   display: inline-block;
+   padding-top: 5px;
+}
+#card2{
+   margin-left: 140px;
+   padding: 3px;
+    background-color: rgb(218, 241, 255);
+    border: 3px solid rgb(0, 28, 151);
+    display: inline-block;
+    text-align: center;
+    border-radius: 15px;
+    width: 150px;
+    height: 240px;
+}
+#layout{
+    width: 80%;
+   height: 90px;
+   border-radius: 1px;
+   display: inline-block;
+   padding-top: 5px;
+
+}
+#card3{
+   margin-left: 140px;
+   padding: 3px;
+    background-color: rgb(218, 241, 255);
+    border: 3px solid rgb(0, 28, 151);
+    display: inline-block;
+    text-align: center;
+    border-radius: 15px;
+    width: 150px;
+    height: 235px;
+}
+#frontend{
+   display: inline-block;
+    width: 40%;
+    vertical-align: right;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 180px;
+
+    
+}
+h1{
+    color: rgb(0, 28, 151);
+}
+.about{
+   background-color:  rgb(159, 220, 255);
+}
+.services{
+   text-align: center;
+   background-color: darkblue;
+   color: white;
+}
+#sourcecode{
+    width: 290px;
+    height: 150px;
+    margin-left: 130px;
+    border-radius: 20px;
+}
+#about{
+    color: white;
+    background-color: darkblue;
+}
+.email{
+    color: #000000;
+    text-decoration: none;
+}
+.email:hover{
+    color: rgb(32, 203, 255);
+}
+.copyright{
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+}
+.account{
+    text-decoration:none ;
+    color: black;
+}
+.account:hover{
+    color: rgb(32, 203, 255);
+}
+
